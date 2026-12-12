@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="将国内银行、政务、网盘与游戏平台强制直连的规则写法">
+  <rect width="1200" height="630" fill="#fafaf9"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#292524" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#991b1b"/>
+  <g><circle cx="948" cy="308.5" r="48" fill="none" stroke="#292524" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="93" fill="none" stroke="#292524" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="137" fill="none" stroke="#292524" stroke-width="1.2" opacity="0.35"/><polygon points="948,232 1040,255 1053,369 948,404 838,372 863,259" fill="#991b1b" fill-opacity="0.28" stroke="#991b1b" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#991b1b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 分流规则进阶</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#292524" stroke-width="2"/>
+  <text x="64" y="252" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">将国内银行、政务、网盘与游戏平</text>
+  <text x="64" y="310" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">台强制直连的规则写法</text>
+  <text x="64" y="378" fill="#57534e" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">防止本地服务因识别海外 IP 触发安全验证或降速。</text>
+  <text x="64" y="534" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // RUL-CHINA-BANK-GOV-DIRECT-RULES</text>
+</svg>

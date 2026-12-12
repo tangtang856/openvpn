@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Steam 商店、创意工坊与社区访问异常的分流配置教程">
+  <rect width="1200" height="630" fill="#18181b"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#3f3f46" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#f59e0b"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#3f3f46" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#3f3f46" stroke-width="2"/>
+      <polyline points="792,429 844,370 896,345 948,347 1000,377 1052,423 1104,361" stroke="#f59e0b" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,181 844,267 896,256 948,277 1000,194 1052,240 1104,240" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 流媒体与游戏影音</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#3f3f46" stroke-width="2"/>
+  <text x="64" y="252" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Steam 商店、创意工坊与社</text>
+  <text x="64" y="310" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">区访问异常的分流配置教程</text>
+  <text x="64" y="378" fill="#a1a1aa" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">仅让商店社区域名走代理、游戏安装包下载保持高速直连省流量。</text>
+  <text x="64" y="534" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // MED-STEAM-STORE-COMMUNITY-FIX</text>
+</svg>

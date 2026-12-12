@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="开发调用 OpenAI / Anthropic API 时如何避免请求超时与重试失败">
+  <rect width="1200" height="630" fill="#f7f5fb"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#6d28d9"/>
+  <g><circle cx="948" cy="308.5" r="28" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-dasharray="43 18" opacity="0.85"/><circle cx="948" cy="308.5" r="52" fill="none" stroke="#db2777" stroke-width="2.2" stroke-dasharray="53 18" opacity="0.85"/><circle cx="948" cy="308.5" r="76" fill="none" stroke="#6d28d9" stroke-width="4" stroke-dasharray="76 18" opacity="0.85"/><circle cx="948" cy="308.5" r="100" fill="none" stroke="#db2777" stroke-width="2.2" stroke-dasharray="60 18" opacity="0.85"/><circle cx="948" cy="308.5" r="124" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-dasharray="101 18" opacity="0.85"/><circle cx="948" cy="308.5" r="14" fill="#6d28d9"/></g>
+  <text x="64" y="148" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · AI 时代网络专题</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4c1d95" stroke-width="2"/>
+  <text x="64" y="252" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">开发调用 OpenAI / A</text>
+  <text x="64" y="310" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">nthropic API 时…</text>
+  <text x="64" y="378" fill="#5b5573" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">介绍低丢包专线与本地代理池结合的稳健实践。</text>
+  <text x="64" y="534" fill="#5b5573" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AIS-OPENAI-API-DEV-STABILITY</text>
+</svg>

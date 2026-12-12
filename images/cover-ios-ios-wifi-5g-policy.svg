@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="iPhone 在公司 Wi-Fi 与 5G 移动网下自动切换节点技巧">
+  <rect width="1200" height="630" fill="#18181b"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#3f3f46" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#f59e0b"/>
+  <g><circle cx="948" cy="308.5" r="48" fill="none" stroke="#3f3f46" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="93" fill="none" stroke="#3f3f46" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="137" fill="none" stroke="#3f3f46" stroke-width="1.2" opacity="0.35"/><polygon points="948,243 1037,257 1058,372 948,438 879,348 840,246" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · iOS 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#3f3f46" stroke-width="2"/>
+  <text x="64" y="252" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">iPhone 在公司 Wi-F</text>
+  <text x="64" y="310" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">i 与 5G 移动网下自动切…</text>
+  <text x="64" y="378" fill="#a1a1aa" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">针对移动网络与宽带差异，利用策略组与按需规则保持全天候流畅。</text>
+  <text x="64" y="534" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // IOS-IOS-WIFI-5G-POLICY</text>
+</svg>

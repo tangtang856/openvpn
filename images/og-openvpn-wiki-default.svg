@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="首选机场VPN推荐与节点评测">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#b91c1c"/>
+  <g>
+    <circle cx="838.8" cy="315.5" r="18" fill="#ffffff" stroke="#18181b" stroke-width="2.5"/>
+    <circle cx="954.24" cy="216.66" r="16" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5"/>
+    <circle cx="954.24" cy="414.34000000000003" r="16" fill="#f2efe8" stroke="#18181b" stroke-width="2.5"/>
+    <circle cx="1066.56" cy="315.5" r="20" fill="#18181b"/>
+    <line x1="860.64" y1="294.32" x2="932.4" y2="234.31" stroke="#b91c1c" stroke-width="2.5"/>
+    <line x1="860.64" y1="336.68" x2="932.4" y2="396.69" stroke="#18181b" stroke-width="2"/>
+    <line x1="976.0799999999999" y1="234.31" x2="1041.6" y2="294.32" stroke="#b91c1c" stroke-width="2.5"/>
+    <line x1="976.0799999999999" y1="396.69" x2="1041.6" y2="336.68" stroke="#18181b" stroke-width="2"/>
+  </g>
+  <text x="64" y="170" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">OPENVPN.WIKI · 评测刊</text>
+  <line x1="64" y1="195" x2="244" y2="195" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="302" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">首选机场VPN推荐与节点评测</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="20">场景指南 · 横向排行 · 三网实测 · 协议科普 · 客户端教程</text>
+  <text x="64" y="529" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

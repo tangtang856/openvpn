@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="IEPL/IPLC 专线与主流代理协议解析">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#b91c1c"/>
+  <g>
+      <rect x="792" y="139" width="312" height="84.72" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+      <rect x="792" y="266.08" width="312" height="84.72" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5"/>
+      <rect x="792" y="393.15999999999997" width="312" height="84.72" fill="#18181b"/>
+    </g>
+  <text x="64" y="170" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">EXPLAINER · 协议与架构</text>
+  <line x1="64" y1="195" x2="244" y2="195" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="302" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">IEPL/IPLC 专线与主流代理协议解析</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="20">Shadowsocks · Trojan · VLESS (Reality) · Hysteria2</text>
+  <text x="64" y="529" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

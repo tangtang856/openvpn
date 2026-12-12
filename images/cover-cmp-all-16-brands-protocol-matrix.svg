@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="16 大核验品牌支持协议矩阵：VLESS / Hysteria2 / Trojan / SS">
+  <rect width="1200" height="630" fill="#fafaf9"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#292524" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#991b1b"/>
+  <g><path d="M 948 174 L 1029 241.5 L 1029 341.4 Q 948 457.5 948 444 Q 867 403.5 867 341.4 L 867 241.5 Z" fill="#f5f5f4" stroke="#991b1b" stroke-width="3.5"/><circle cx="948" cy="305" r="18" fill="#991b1b"/><line x1="918" y1="342.5" x2="978" y2="342.5" stroke="#292524" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#991b1b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 16大品牌横向点评</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#292524" stroke-width="2"/>
+  <text x="64" y="252" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">16 大核验品牌支持协议矩阵：</text>
+  <text x="64" y="310" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">VLESS / Hyster…</text>
+  <text x="64" y="378" fill="#57534e" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">快速查出支持你心仪协议的全部对应品牌。</text>
+  <text x="64" y="534" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CMP-ALL-16-BRANDS-PROTOCOL-MATRI</text>
+</svg>

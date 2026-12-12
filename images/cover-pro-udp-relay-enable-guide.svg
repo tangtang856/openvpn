@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="客户端开启 UDP 转发教程：改善语音通话、游戏与 QUIC 体验">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#b91c1c"/>
+  <g><line x1="792" y1="491" x2="1104" y2="491" stroke="#18181b" stroke-width="2"/><rect x="792" y="273" width="44" height="218" rx="3" fill="#18181b" stroke="#18181b" stroke-width="1.5"/><rect x="845" y="213" width="44" height="278" rx="3" fill="#fef2f2" stroke="#18181b" stroke-width="1.5"/><rect x="898" y="259" width="44" height="232" rx="3" fill="#18181b" stroke="#18181b" stroke-width="1.5"/><rect x="951" y="311" width="44" height="180" rx="3" fill="#b91c1c" stroke="#18181b" stroke-width="1.5"/><rect x="1004" y="364" width="44" height="127" rx="3" fill="#18181b" stroke="#18181b" stroke-width="1.5"/><rect x="1057" y="292" width="44" height="199" rx="3" fill="#fef2f2" stroke="#18181b" stroke-width="1.5"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 协议调优与提速</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">客户端开启 UDP 转发教程：</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">改善语音通话、游戏与 QUI…</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">检查节点与客户端两侧 UDP 开关，解决 Discord/…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRO-UDP-RELAY-ENABLE-GUIDE</text>
+</svg>

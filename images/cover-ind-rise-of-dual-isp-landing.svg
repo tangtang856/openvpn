@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="原生双 ISP 落地成为高端专线新标配背后的行业推力">
+  <rect width="1200" height="630" fill="#fafaf9"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#292524" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#991b1b"/>
+  <g><path d="M 812 374 L 903 200 L 993 178 L 1084 308" fill="none" stroke="#991b1b" stroke-width="4"/><g><rect x="800" y="362" width="24" height="24" rx="4" fill="#f5f5f4" stroke="#292524" stroke-width="2"/><rect x="891" y="188" width="24" height="24" rx="4" fill="#f5f5f4" stroke="#292524" stroke-width="2"/><rect x="981" y="166" width="24" height="24" rx="4" fill="#f5f5f4" stroke="#292524" stroke-width="2"/><rect x="1072" y="296" width="24" height="24" rx="4" fill="#991b1b" stroke="#292524" stroke-width="2"/></g></g>
+  <text x="64" y="148" fill="#991b1b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 行业观察与复盘</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#292524" stroke-width="2"/>
+  <text x="64" y="252" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">原生双 ISP 落地成为高端专</text>
+  <text x="64" y="310" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">线新标配背后的行业推力</text>
+  <text x="64" y="378" fill="#57534e" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">流媒体与 AI 风控升级正在倒逼服务商提升落地 IP 质量。</text>
+  <text x="64" y="534" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // IND-RISE-OF-DUAL-ISP-LANDING</text>
+</svg>

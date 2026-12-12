@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="网速慢不一定怪机场：5 分钟测出你家宽带的真实瓶颈">
+  <rect width="1200" height="630" fill="#f7f5fb"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#6d28d9"/>
+  <g>
+      <circle cx="948" cy="308.5" r="119" fill="none" stroke="#ede9fe" stroke-width="22"/>
+      <circle cx="948" cy="308.5" r="119" fill="none" stroke="#6d28d9" stroke-width="22" stroke-dasharray="424 748" transform="rotate(35 948 308.5)"/>
+      <circle cx="948" cy="308.5" r="60" fill="none" stroke="#4c1d95" stroke-width="1.5" stroke-dasharray="5 5"/>
+    </g>
+  <text x="64" y="148" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 三网宽带观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4c1d95" stroke-width="2"/>
+  <text x="64" y="252" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">网速慢不一定怪机场：5 分钟测</text>
+  <text x="64" y="310" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">出你家宽带的真实瓶颈</text>
+  <text x="64" y="378" fill="#5b5573" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">排查老旧光猫、百兆网线、2.4G Wi-Fi 干扰与路由器…</text>
+  <text x="64" y="534" fill="#5b5573" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // ISP-FIND-YOUR-LOCAL-BOTTLENECK</text>
+</svg>

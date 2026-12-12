@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="特殊时段跨境网络波动时的节点切换与灾备应对策略">
+  <rect width="1200" height="630" fill="#f9f9f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#365314" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#4d7c0f"/>
+  <g><circle cx="948" cy="308.5" r="28" fill="none" stroke="#4d7c0f" stroke-width="2.2" stroke-dasharray="108 18" opacity="0.85"/><circle cx="948" cy="308.5" r="52" fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="105 18" opacity="0.85"/><circle cx="948" cy="308.5" r="76" fill="none" stroke="#4d7c0f" stroke-width="4" stroke-dasharray="40 18" opacity="0.85"/><circle cx="948" cy="308.5" r="100" fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="94 18" opacity="0.85"/><circle cx="948" cy="308.5" r="124" fill="none" stroke="#4d7c0f" stroke-width="2.2" stroke-dasharray="38 18" opacity="0.85"/><circle cx="948" cy="308.5" r="14" fill="#4d7c0f"/></g>
+  <text x="64" y="148" fill="#4d7c0f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 行业观察与复盘</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#365314" stroke-width="2"/>
+  <text x="64" y="252" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">特殊时段跨境网络波动时的节点切</text>
+  <text x="64" y="310" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">换与灾备应对策略</text>
+  <text x="64" y="378" fill="#4d5c3b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">强调多协议支持、专线入口与备用订阅在关键时刻的价值。</text>
+  <text x="64" y="534" fill="#4d5c3b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // IND-SENSITIVE-PERIOD-STABILITY</text>
+</svg>

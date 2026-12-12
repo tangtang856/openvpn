@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Android 分应用代理教程：白名单与黑名单模式怎么选">
+  <rect width="1200" height="630" fill="#f9f9f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#365314" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#4d7c0f"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#365314" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#365314" stroke-width="2"/>
+      <polyline points="792,424 844,417 896,417 948,432 1000,343 1052,401 1104,402" stroke="#4d7c0f" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,278 844,281 896,262 948,253 1000,257 1052,277 1104,290" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#4d7c0f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · Android 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#365314" stroke-width="2"/>
+  <text x="64" y="252" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Android 分应用代理教程</text>
+  <text x="64" y="310" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">：白名单与黑名单模式怎么选</text>
+  <text x="64" y="378" fill="#4d5c3b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">让国内支付、银行与打车 App 彻底绕过代理，同时保证海外…</text>
+  <text x="64" y="534" fill="#4d5c3b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AND-ANDROID-PER-APP-PROXY</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="openvpn.wiki 持续核验与更新机制说明：如何保持数据不过期">
+  <rect width="1200" height="630" fill="#fdf8f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#7c2d12" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#c2410c"/>
+  <g>
+      <rect x="792" y="126" width="151" height="138" fill="#c2410c" stroke="#7c2d12" stroke-width="2"/>
+      <rect x="949" y="126" width="155" height="138" fill="#ffedd5" stroke="#7c2d12" stroke-width="2"/>
+      <rect x="792" y="270" width="151" height="221" fill="#ffedd5" stroke="#7c2d12" stroke-width="2"/>
+      <circle cx="1027" cy="381" r="42" fill="#18181b" stroke="#7c2d12" stroke-width="2"/>
+    </g>
+  <text x="64" y="148" fill="#c2410c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 行业观察与复盘</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#7c2d12" stroke-width="2"/>
+  <text x="64" y="252" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">openvpn.wiki 持续</text>
+  <text x="64" y="310" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">核验与更新机制说明：如何保持…</text>
+  <text x="64" y="378" fill="#57534e" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">公开本站 16 家品牌价格、流量、专属福利与教程文档的维护…</text>
+  <text x="64" y="534" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // IND-OPENVPN-WIKI-VERIFICATION-FL</text>
+</svg>

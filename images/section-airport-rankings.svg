@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="综合评分与方案排行">
+  <rect width="800" height="450" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="764" height="414" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="764" height="8" fill="#b91c1c"/>
+  <g>
+      <rect x="528" y="225" width="39.52" height="126" fill="#d6d3cb" stroke="#18181b" stroke-width="1.5"/>
+      <rect x="582.08" y="169.56" width="39.52" height="181.44" fill="#a1a1aa" stroke="#18181b" stroke-width="1.5"/>
+      <rect x="636.16" y="119.16" width="39.52" height="231.84" fill="#b91c1c" stroke="#18181b" stroke-width="1.5"/>
+      <rect x="690.24" y="189.72" width="39.52" height="161.28" fill="#18181b"/>
+    </g>
+  <text x="42" y="122" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">NO.02 · 机场排行</text>
+  <line x1="42" y1="140" x2="222" y2="140" stroke="#18181b" stroke-width="2"/>
+  <text x="42" y="216" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="31" font-weight="800">综合评分与方案排行</text>
+  <text x="42" y="270" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16">稳定性权重 · 协议兼容 · 月付成本横向对比</text>
+  <text x="42" y="378" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

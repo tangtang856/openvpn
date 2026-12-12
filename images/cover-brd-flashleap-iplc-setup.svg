@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="闪跃 FlashLeap 上手教程：IPLC 纯专线低延迟办公与游戏配置">
+  <rect width="1200" height="630" fill="#f3f8fa"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#155e75" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#0e7490"/>
+  <g><rect x="819" y="126" width="258" height="77" rx="6" fill="#0e7490" stroke="#155e75" stroke-width="2"/><rect x="837" y="217" width="222" height="77" rx="6" fill="#0e7490" stroke="#155e75" stroke-width="2"/><rect x="812" y="308" width="273" height="77" rx="6" fill="#cffafe" stroke="#155e75" stroke-width="2"/><rect x="831" y="399" width="235" height="77" rx="6" fill="#cffafe" stroke="#155e75" stroke-width="2"/></g>
+  <text x="64" y="148" fill="#0e7490" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 核验品牌上手专篇</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#155e75" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">闪跃 FlashLeap 上手</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">教程：IPLC 纯专线低延迟…</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">指导如何筛选闪跃 FlashLeap 最低延迟港日节点并开…</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // BRD-FLASHLEAP-IPLC-SETUP</text>
+</svg>

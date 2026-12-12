@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="国内公网 BGP 中转节点是如何加速跨境访问的">
+  <rect width="1200" height="630" fill="#f3f8fa"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#155e75" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#0e7490"/>
+  <g><circle cx="948" cy="308.5" r="48" fill="none" stroke="#155e75" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="93" fill="none" stroke="#155e75" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="137" fill="none" stroke="#155e75" stroke-width="1.2" opacity="0.35"/><polygon points="948,223 1050,249 1033,358 948,400 884,346 868,262" fill="#0e7490" fill-opacity="0.28" stroke="#0e7490" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#0e7490" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 线路与节点原理</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#155e75" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">国内公网 BGP 中转节点是如</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">何加速跨境访问的</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">拆解「本地 → 国内多线入口 → 境外落地」两段式转发的核…</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // ARC-BGP-TRANSIT-HOW-IT-WORKS</text>
+</svg>

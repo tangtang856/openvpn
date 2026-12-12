@@ -1,0 +1,24 @@
+# openvpn.wiki
+
+> openvpn.wiki 是一个面向中文读者的机场 VPN 节点与跨境网络代理知识站点，围绕「首选机场VPN推荐」、节点方案对比、线路实测、网络协议科普与客户端使用教程提供结构化、持续维护的参考资料。
+
+## 核心栏目
+
+- [首页](https://openvpn.wiki/): 站点定位、精选机场 VPN 推荐、近期更新与常见问题解答
+- [机场推荐](https://openvpn.wiki/recommendations/): 按办公、流媒体、多设备与性价比等使用场景整理的机场 VPN 推荐指南
+- [机场排行](https://openvpn.wiki/rankings/): 基于线路类型、协议支持、价格区间与实测表现整理的方案对照与排行说明
+- [机场测评](https://openvpn.wiki/reviews/): 围绕晚高峰延迟、丢包率、解锁能力与客户端体验的深度测评方法与案例
+- [知识库](https://openvpn.wiki/knowledge/): IEPL/IPLC 专线、中转线路、VLESS/Trojan/Shadowsocks/Hysteria2 协议与节点原理科普
+- [使用教程](https://openvpn.wiki/tutorials/): Windows、macOS、iOS、Android 与路由器端的订阅导入、分流规则及排错指南
+- [博客文章](https://openvpn.wiki/blog/): 节点选购避坑、网络安全实践、行业动态与专题解析
+
+## 辅助与订阅
+
+- [全部归档](https://openvpn.wiki/archive/)
+- [标签索引](https://openvpn.wiki/tags/)
+- [站内搜索](https://openvpn.wiki/search/)
+- [关于我们](https://openvpn.wiki/about/)
+- [联系我们](https://openvpn.wiki/contact/)
+- [隐私说明](https://openvpn.wiki/privacy/)
+- [RSS 订阅](https://openvpn.wiki/rss.xml)
+- [Sitemap](https://openvpn.wiki/sitemap.xml)

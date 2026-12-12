@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="macOS 开启增强模式（TUN）接管终端与全应用流量指南">
+  <rect width="1200" height="630" fill="#18181b"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#3f3f46" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#f59e0b"/>
+  <g><circle cx="948" cy="308.5" r="48" fill="none" stroke="#3f3f46" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="93" fill="none" stroke="#3f3f46" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="137" fill="none" stroke="#3f3f46" stroke-width="1.2" opacity="0.35"/><polygon points="948,242 1052,248 1013,346 948,381 893,340 848,251" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · macOS 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#3f3f46" stroke-width="2"/>
+  <text x="64" y="252" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">macOS 开启增强模式接管终</text>
+  <text x="64" y="310" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">端与全应用流量指南</text>
+  <text x="64" y="378" fill="#a1a1aa" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">解决 macOS 下终端、Docker 与非系统代理应用无…</text>
+  <text x="64" y="534" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // MAC-MACOS-ENHANCED-MODE-TUN</text>
+</svg>

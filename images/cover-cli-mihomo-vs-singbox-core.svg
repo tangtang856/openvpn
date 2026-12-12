@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="开源代理内核 Mihomo 与 sing-box 选型参考：普通用户有区别吗">
+  <rect width="1200" height="630" fill="#f4f7f5"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#14532d" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#15803d"/>
+  <g>
+      <rect x="792" y="126" width="174" height="145" fill="#15803d" stroke="#14532d" stroke-width="2"/>
+      <rect x="972" y="126" width="132" height="145" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+      <rect x="792" y="277" width="174" height="214" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+      <circle cx="1038" cy="384" r="31" fill="#0f172a" stroke="#14532d" stroke-width="2"/>
+    </g>
+  <text x="64" y="148" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 客户端生态观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#14532d" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">开源代理内核 Mihomo 与</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800"> sing-box 选型参考…</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">对比协议覆盖、内存占用与规则集生态，帮你理性选择客户端。</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CLI-MIHOMO-VS-SINGBOX-CORE</text>
+</svg>

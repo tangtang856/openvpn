@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Hugging Face 模型与数据集高速拉取的代理与断点续传技巧">
+  <rect width="1200" height="630" fill="#1e1b4b"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4338ca" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#38bdf8"/>
+  <g><path d="M 948 174 L 1029 241.5 L 1029 341.4 Q 948 457.5 948 444 Q 867 403.5 867 341.4 L 867 241.5 Z" fill="#312e81" stroke="#38bdf8" stroke-width="3.5"/><circle cx="948" cy="319" r="15" fill="#38bdf8"/><line x1="918" y1="342.5" x2="978" y2="342.5" stroke="#4338ca" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · AI 与海外办公实操</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4338ca" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Hugging Face 模型</text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">与数据集高速拉取的代理与断点…</text>
+  <text x="64" y="378" fill="#c7d2fe" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">搭配大带宽节点与 hf_transfer 提速大体积权重文…</text>
+  <text x="64" y="534" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AIW-HUGGINGFACE-MODEL-DOWNLOAD</text>
+</svg>

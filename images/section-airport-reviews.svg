@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="三网晚高峰深度实测">
+  <rect width="800" height="450" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="764" height="414" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="764" height="8" fill="#b91c1c"/>
+  <g fill="none" stroke-linecap="square">
+      <line x1="528" y1="351" x2="736" y2="351" stroke="#18181b" stroke-width="2"/>
+      <line x1="528" y1="99" x2="528" y2="351" stroke="#18181b" stroke-width="2"/>
+      <polyline points="536,280.44 598.72,270.36 667.36,262.8 725.6,265.32000000000005" stroke="#b91c1c" stroke-width="4"/>
+      <polyline points="536,212.4 598.72,149.4 667.36,225 725.6,144.36" stroke="#18181b" stroke-width="3" stroke-dasharray="6 5"/>
+    </g>
+  <text x="42" y="122" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">NO.03 · 机场测评</text>
+  <line x1="42" y1="140" x2="222" y2="140" stroke="#18181b" stroke-width="2"/>
+  <text x="42" y="216" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="31" font-weight="800">三网晚高峰深度实测</text>
+  <text x="42" y="270" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16">电信 / 联通 / 移动延迟抖动与丢包观测报告</text>
+  <text x="42" y="378" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

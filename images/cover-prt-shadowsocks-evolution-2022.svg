@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Shadowsocks 协议十年演进：为什么 AEAD-2022 依然经典">
+  <rect width="1200" height="630" fill="#f7f5fb"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#6d28d9"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#4c1d95" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#4c1d95" stroke-width="2"/>
+      <polyline points="792,423 844,382 896,417 948,335 1000,401 1052,407 1104,362" stroke="#6d28d9" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,248 844,273 896,214 948,237 1000,186 1052,249 1104,269" stroke="#db2777" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 协议演进与安全</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4c1d95" stroke-width="2"/>
+  <text x="64" y="252" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Shadowsocks 协议十</text>
+  <text x="64" y="310" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">年演进：为什么 AEAD-2…</text>
+  <text x="64" y="378" fill="#5b5573" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">回顾 SS 轻量低开销的基因与在纯专线场景下的不可替代性。</text>
+  <text x="64" y="534" fill="#5b5573" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRT-SHADOWSOCKS-EVOLUTION-2022</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="开启 HTTPS 就绝对安全了吗？了解 SNI 与基础元数据保护">
+  <rect width="1200" height="630" fill="#18181b"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#3f3f46" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#f59e0b"/>
+  <g>
+      <circle cx="948" cy="308.5" r="119" fill="none" stroke="#27272a" stroke-width="22"/>
+      <circle cx="948" cy="308.5" r="119" fill="none" stroke="#f59e0b" stroke-width="22" stroke-dasharray="297 748" transform="rotate(57 948 308.5)"/>
+      <circle cx="948" cy="308.5" r="60" fill="none" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="5 5"/>
+    </g>
+  <text x="64" y="148" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 隐私与安全实践</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#3f3f46" stroke-width="2"/>
+  <text x="64" y="252" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">开启 HTTPS 就绝对安全了</text>
+  <text x="64" y="310" fill="#fafafa" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">吗？了解 SNI 与基础元数…</text>
+  <text x="64" y="378" fill="#a1a1aa" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">科普传输加密边界，建立理性的网络安全认知。</text>
+  <text x="64" y="534" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRV-HTTPS-SNI-METADATA-BASICS</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="iOS 客户端手动添加自定义域名代理或直连规则教程">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#b91c1c"/>
+  <g><rect x="842" y="126" width="213" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="809" y="217" width="279" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="814" y="308" width="268" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="830" y="399" width="237" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · iOS 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">iOS 客户端手动添加自定义域</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">名代理或直连规则教程</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">教你把特定海外网站加入 PROXY，或把国内办公内网加入 …</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // IOS-IOS-CUSTOM-DOMAIN-RULES</text>
+</svg>

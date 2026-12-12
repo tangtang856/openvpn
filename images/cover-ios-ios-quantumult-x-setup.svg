@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="iOS Quantumult X 订阅导入与基础分流策略配置教程">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#374151" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#10b981"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#374151" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#374151" stroke-width="2"/>
+      <polyline points="792,363 844,355 896,416 948,433 1000,397 1052,331 1104,374" stroke="#10b981" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,217 844,263 896,186 948,172 1000,184 1052,216 1104,233" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · iOS 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#374151" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">iOS Quantumult </text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">X 订阅导入与基础分流策略配…</text>
+  <text x="64" y="378" fill="#9ca3af" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">讲解圈 X 添加节点订阅、分流规则引用与策略组手动/自动测…</text>
+  <text x="64" y="534" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // IOS-IOS-QUANTUMULT-X-SETUP</text>
+</svg>

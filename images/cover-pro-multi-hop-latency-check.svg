@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="排查高延迟根源：区分本地 Wi-Fi 丢包与跨境线路拥塞">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#b91c1c"/>
+  <g>
+      <circle cx="948" cy="308.5" r="119" fill="none" stroke="#fef2f2" stroke-width="22"/>
+      <circle cx="948" cy="308.5" r="119" fill="none" stroke="#b91c1c" stroke-width="22" stroke-dasharray="351 748" transform="rotate(149 948 308.5)"/>
+      <circle cx="948" cy="308.5" r="60" fill="none" stroke="#18181b" stroke-width="1.5" stroke-dasharray="5 5"/>
+    </g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 协议调优与提速</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">排查高延迟根源：区分本地 Wi</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">-Fi 丢包与跨境线路拥塞</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">使用 ping 网关、tracert 与客户端延迟对比快速…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRO-MULTI-HOP-LATENCY-CHECK</text>
+</svg>

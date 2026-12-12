@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="暮光网络上手教程：VLESS 专线节点导入与晚高峰测速设置">
+  <rect width="1200" height="630" fill="#f4f7f5"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#14532d" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#15803d"/>
+  <g>
+      <rect x="792" y="126" width="162" height="231" fill="#15803d" stroke="#14532d" stroke-width="2"/>
+      <rect x="960" y="126" width="144" height="231" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+      <rect x="792" y="363" width="162" height="128" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+      <circle cx="1032" cy="427" r="33" fill="#0f172a" stroke="#14532d" stroke-width="2"/>
+    </g>
+  <text x="64" y="148" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 核验品牌上手专篇</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#14532d" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">暮光网络上手教程：VLESS </text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">专线节点导入与晚高峰测速设置</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">介绍暮光网络 ¥20/120GB 起专线套餐的客户端配置与…</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // BRD-TWILIGHT-SETUP-GUIDE</text>
+</svg>

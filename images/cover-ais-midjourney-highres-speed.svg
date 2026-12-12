@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Midjourney 高清出图与大图预览提速的网络选线心得">
+  <rect width="1200" height="630" fill="#f3f8fa"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#155e75" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#0e7490"/>
+  <g><path d="M 812 435 L 903 349 L 993 333 L 1084 455" fill="none" stroke="#0e7490" stroke-width="4"/><g><rect x="800" y="423" width="24" height="24" rx="4" fill="#cffafe" stroke="#155e75" stroke-width="2"/><rect x="891" y="337" width="24" height="24" rx="4" fill="#cffafe" stroke="#155e75" stroke-width="2"/><rect x="981" y="321" width="24" height="24" rx="4" fill="#cffafe" stroke="#155e75" stroke-width="2"/><rect x="1072" y="443" width="24" height="24" rx="4" fill="#0e7490" stroke="#155e75" stroke-width="2"/></g></g>
+  <text x="64" y="148" fill="#0e7490" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · AI 时代网络专题</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#155e75" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Midjourney 高清出图</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">与大图预览提速的网络选线心得</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">优化 Discord 图片 CDN 加载速度，提升创作效率。</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AIS-MIDJOURNEY-HIGHRES-SPEED</text>
+</svg>

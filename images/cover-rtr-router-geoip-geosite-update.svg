@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="OpenWrt 定时自动更新 GeoIP 与 GeoSite 分流数据库教程">
+  <rect width="1200" height="630" fill="#f7f5fb"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#6d28d9"/>
+  <g>
+      <rect x="792" y="126" width="115" height="175" fill="#6d28d9" stroke="#4c1d95" stroke-width="2"/>
+      <rect x="913" y="126" width="191" height="175" fill="#ede9fe" stroke="#4c1d95" stroke-width="2"/>
+      <rect x="792" y="307" width="115" height="184" fill="#ede9fe" stroke="#4c1d95" stroke-width="2"/>
+      <circle cx="1009" cy="399" r="36" fill="#db2777" stroke="#4c1d95" stroke-width="2"/>
+    </g>
+  <text x="64" y="148" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 路由器与透明代理</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4c1d95" stroke-width="2"/>
+  <text x="64" y="252" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">OpenWrt 定时自动更新 </text>
+  <text x="64" y="310" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">GeoIP 与 GeoSit…</text>
+  <text x="64" y="378" fill="#5b5573" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">保持国内外分流规则常新，减少新上线海外域名走错直连的情况。</text>
+  <text x="64" y="534" fill="#5b5573" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // RTR-ROUTER-GEOIP-GEOSITE-UPDATE</text>
+</svg>

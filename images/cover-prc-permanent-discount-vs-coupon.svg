@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="一次性优惠码 vs 永久 6 折续费优惠：长期使用差价有多大">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#374151" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#10b981"/>
+  <g><circle cx="948" cy="308.5" r="28" fill="none" stroke="#10b981" stroke-width="2.2" stroke-dasharray="105 18" opacity="0.85"/><circle cx="948" cy="308.5" r="52" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="98 18" opacity="0.85"/><circle cx="948" cy="308.5" r="76" fill="none" stroke="#10b981" stroke-width="4" stroke-dasharray="59 18" opacity="0.85"/><circle cx="948" cy="308.5" r="100" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="96 18" opacity="0.85"/><circle cx="948" cy="308.5" r="124" fill="none" stroke="#10b981" stroke-width="2.2" stroke-dasharray="96 18" opacity="0.85"/><circle cx="948" cy="308.5" r="14" fill="#10b981"/></g>
+  <text x="64" y="148" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 价格与计费避坑</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#374151" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">一次性优惠码 vs 永久 6 </text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">折续费优惠：长期使用差价有多大</text>
+  <text x="64" y="378" fill="#9ca3af" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">对比首单立减与新购/续费永久 6 折（如跳跳鱼本站福利）的…</text>
+  <text x="64" y="534" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRC-PERMANENT-DISCOUNT-VS-COUPON</text>
+</svg>

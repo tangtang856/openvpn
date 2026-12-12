@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="自动测速选线（URL-Test）好用吗？什么时候反而会导致掉线">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#b91c1c"/>
+  <g><circle cx="948" cy="308.5" r="48" fill="none" stroke="#18181b" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="93" fill="none" stroke="#18181b" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="137" fill="none" stroke="#18181b" stroke-width="1.2" opacity="0.35"/><polygon points="948,202 1061,243 1013,346 948,375 846,368 872,264" fill="#b91c1c" fill-opacity="0.28" stroke="#b91c1c" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 客户端生态观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">自动测速选线好用吗？什么时候反</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">而会导致掉线</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">分析频繁切线对游戏、SSH 与 AI 登录态的影响及替代方…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CLI-URL-TEST-PROS-AND-CONS</text>
+</svg>

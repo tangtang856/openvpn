@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="PS5 主机通过路由器代理实现商店满速下载与低延迟联机">
+  <rect width="1200" height="630" fill="#f4f7f5"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#14532d" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#15803d"/>
+  <g><path d="M 812 392 L 903 363 L 993 248 L 1084 270" fill="none" stroke="#15803d" stroke-width="4"/><g><rect x="800" y="380" width="24" height="24" rx="4" fill="#dcfce7" stroke="#14532d" stroke-width="2"/><rect x="891" y="351" width="24" height="24" rx="4" fill="#dcfce7" stroke="#14532d" stroke-width="2"/><rect x="981" y="236" width="24" height="24" rx="4" fill="#dcfce7" stroke="#14532d" stroke-width="2"/><rect x="1072" y="258" width="24" height="24" rx="4" fill="#15803d" stroke="#14532d" stroke-width="2"/></g></g>
+  <text x="64" y="148" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 流媒体与游戏影音</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#14532d" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">PS5 主机通过路由器代理实现</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">商店满速下载与低延迟联机</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">开启路由器 UDP 转发并优先选择港/日低延迟 IPLC/…</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // MED-PS5-ONLINE-DOWNLOAD-BOOST</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="2027 首选机场VPN推荐决策框架">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#b91c1c"/>
+  <g>
+      <rect x="792" y="139" width="312" height="353" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+      <rect x="810" y="216.66" width="14" height="14" fill="#b91c1c"/>
+      <rect x="834" y="223.72" width="248" height="8" fill="#18181b"/>
+      <rect x="810" y="311.97" width="14" height="14" fill="#18181b"/>
+      <rect x="834" y="319.03" width="230" height="8" fill="#71717a"/>
+      <rect x="810" y="407.28000000000003" width="14" height="14" fill="#b91c1c"/>
+      <rect x="834" y="414.34000000000003" width="242" height="8" fill="#71717a"/>
+    </g>
+  <text x="64" y="170" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">SPECIAL REPORT · 场景推荐</text>
+  <line x1="64" y1="195" x2="244" y2="195" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="302" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">2027 首选机场VPN推荐决策框架</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="20">远程办公低延迟 · 流媒体大流量 · 主力+备用组合策略</text>
+  <text x="64" y="529" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

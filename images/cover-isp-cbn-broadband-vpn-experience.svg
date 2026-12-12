@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="广电宽带使用机场 VPN 节点的实测观察与协议建议">
+  <rect width="1200" height="630" fill="#fdf8f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#7c2d12" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#c2410c"/>
+  <g>
+      <rect x="792" y="126" width="161" height="160" fill="#c2410c" stroke="#7c2d12" stroke-width="2"/>
+      <rect x="959" y="126" width="145" height="160" fill="#ffedd5" stroke="#7c2d12" stroke-width="2"/>
+      <rect x="792" y="292" width="161" height="199" fill="#ffedd5" stroke="#7c2d12" stroke-width="2"/>
+      <circle cx="1032" cy="392" r="39" fill="#18181b" stroke="#7c2d12" stroke-width="2"/>
+    </g>
+  <text x="64" y="148" fill="#c2410c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 三网宽带观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#7c2d12" stroke-width="2"/>
+  <text x="64" y="252" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">广电宽带使用机场 VPN 节点</text>
+  <text x="64" y="310" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">的实测观察与协议建议</text>
+  <text x="64" y="378" fill="#57534e" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">针对新兴运营商出口特征，推荐兼容性好的多线 BGP 与 V…</text>
+  <text x="64" y="534" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // ISP-CBN-BROADBAND-VPN-EXPERIENCE</text>
+</svg>

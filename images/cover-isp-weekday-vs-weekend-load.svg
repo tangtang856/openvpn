@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="工作日白天与周末晚间节点负载差异及套餐容量规划">
+  <rect width="1200" height="630" fill="#f4f7f5"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#14532d" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#15803d"/>
+  <g><circle cx="948" cy="308.5" r="48" fill="none" stroke="#14532d" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="93" fill="none" stroke="#14532d" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="137" fill="none" stroke="#14532d" stroke-width="1.2" opacity="0.35"/><polygon points="948,185 1045,252 1054,370 948,429 892,341 853,254" fill="#15803d" fill-opacity="0.28" stroke="#15803d" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 三网宽带观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#14532d" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">工作日白天与周末晚间节点负载差</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">异及套餐容量规划</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">避免白天测速满意、周末晚上看剧卡顿的选型错觉。</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // ISP-WEEKDAY-VS-WEEKEND-LOAD</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Windows 代理断流后本地 DNS 缓存污染与网络重置教程">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#b91c1c"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#18181b" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#18181b" stroke-width="2"/>
+      <polyline points="792,359 844,340 896,349 948,385 1000,394 1052,353 1104,390" stroke="#b91c1c" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,198 844,232 896,217 948,279 1000,244 1052,293 1104,212" stroke="#18181b" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · Windows 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Windows 代理断流后本地</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800"> DNS 缓存污染与网络重置…</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">教你清理系统 DNS 缓存、恢复网卡自动获取 DNS，解决…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // WIN-WINDOWS-DNS-HIJACK-REPAIR</text>
+</svg>

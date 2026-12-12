@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Windows 端同时管理主力专线与备用不限时双订阅技巧">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#b91c1c"/>
+  <g><path d="M 948 174 L 1029 241.5 L 1029 341.4 Q 948 457.5 948 444 Q 867 403.5 867 341.4 L 867 241.5 Z" fill="#fef2f2" stroke="#b91c1c" stroke-width="3.5"/><circle cx="948" cy="321" r="24" fill="#b91c1c"/><line x1="918" y1="342.5" x2="978" y2="342.5" stroke="#18181b" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · Windows 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Windows 端同时管理主力</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">专线与备用不限时双订阅技巧</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">演示如何在一款客户端内清晰切换微风网络、大佬云与飞V等不同…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // WIN-WINDOWS-MULTI-AIRPORT-MERGE</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="服务器端 TCP BBR 拥塞控制如何提升单线程下载速度">
+  <rect width="1200" height="630" fill="#f5f6fa"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#1d4ed8"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#1e3a8a" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#1e3a8a" stroke-width="2"/>
+      <polyline points="792,423 844,400 896,434 948,397 1000,329 1052,347 1104,427" stroke="#1d4ed8" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,220 844,227 896,273 948,294 1000,281 1052,194 1104,292" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#1d4ed8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 协议演进与安全</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">服务器端 TCP BBR 拥塞</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">控制如何提升单线程下载速度</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">科普 BBR 算法对长距离跨海高延迟链路的吞吐改善效果。</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRT-TCP-BBR-CONGESTION-CONTROL</text>
+</svg>

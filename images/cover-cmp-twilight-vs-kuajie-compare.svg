@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="暮光网络 vs 跨界：同为 ¥20/120GB 专线档位核心差异解析">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#38bdf8"/>
+  <g><line x1="792" y1="491" x2="1104" y2="491" stroke="#334155" stroke-width="2"/><rect x="792" y="374" width="44" height="117" rx="3" fill="#22c55e" stroke="#334155" stroke-width="1.5"/><rect x="845" y="209" width="44" height="282" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1.5"/><rect x="898" y="173" width="44" height="318" rx="3" fill="#22c55e" stroke="#334155" stroke-width="1.5"/><rect x="951" y="275" width="44" height="216" rx="3" fill="#38bdf8" stroke="#334155" stroke-width="1.5"/><rect x="1004" y="347" width="44" height="144" rx="3" fill="#22c55e" stroke="#334155" stroke-width="1.5"/><rect x="1057" y="261" width="44" height="230" rx="3" fill="#1e293b" stroke="#334155" stroke-width="1.5"/></g>
+  <text x="64" y="148" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 16大品牌横向点评</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#334155" stroke-width="2"/>
+  <text x="64" y="252" fill="#f8fafc" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">暮光网络 vs 跨界：同为 ¥</text>
+  <text x="64" y="310" fill="#f8fafc" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">20/120GB 专线档位核…</text>
+  <text x="64" y="378" fill="#94a3b8" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">从 VLESS vs Trojan/SS 协议偏好与进阶大…</text>
+  <text x="64" y="534" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CMP-TWILIGHT-VS-KUAJIE-COMPARE</text>
+</svg>

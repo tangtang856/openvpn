@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Disney+ 多地区片库访问与节点分流配置教程">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#b91c1c"/>
+  <g><path d="M 812 315 L 903 407 L 993 335 L 1084 200" fill="none" stroke="#b91c1c" stroke-width="4"/><g><rect x="800" y="303" width="24" height="24" rx="4" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="891" y="395" width="24" height="24" rx="4" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="981" y="323" width="24" height="24" rx="4" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="1072" y="188" width="24" height="24" rx="4" fill="#b91c1c" stroke="#18181b" stroke-width="2"/></g></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 流媒体与游戏影音</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Disney+ 多地区片库访问</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">与节点分流配置教程</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">解决登录错误代码 83/73 与加载转圈，选择支持原生解锁…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // MED-DISNEY-PLUS-REGION-SWITCH</text>
+</svg>

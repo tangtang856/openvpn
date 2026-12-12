@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="不同代理协议在手机端对 CPU 与续航的实际影响">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#374151" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#10b981"/>
+  <g><path d="M 948 174 L 1029 241.5 L 1029 341.4 Q 948 457.5 948 444 Q 867 403.5 867 341.4 L 867 241.5 Z" fill="#1f2937" stroke="#10b981" stroke-width="3.5"/><circle cx="948" cy="308" r="22" fill="#10b981"/><line x1="918" y1="342.5" x2="978" y2="342.5" stroke="#374151" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 协议演进与安全</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#374151" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">不同代理协议在手机端对 CPU</text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800"> 与续航的实际影响</text>
+  <text x="64" y="378" fill="#9ca3af" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">对比硬件 AES 加速协议与高负载 UDP 协议的移动耗电…</text>
+  <text x="64" y="534" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRT-ENCRYPTION-BATTERY-IMPACT</text>
+</svg>

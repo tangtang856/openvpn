@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="警惕违背成本常识的「超低价不限设备无限流量」宣传套路">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#b91c1c"/>
+  <g><line x1="792" y1="491" x2="1104" y2="491" stroke="#18181b" stroke-width="2"/><rect x="792" y="349" width="44" height="142" rx="3" fill="#18181b" stroke="#18181b" stroke-width="1.5"/><rect x="845" y="202" width="44" height="289" rx="3" fill="#fef2f2" stroke="#18181b" stroke-width="1.5"/><rect x="898" y="355" width="44" height="136" rx="3" fill="#18181b" stroke="#18181b" stroke-width="1.5"/><rect x="951" y="165" width="44" height="326" rx="3" fill="#b91c1c" stroke="#18181b" stroke-width="1.5"/><rect x="1004" y="280" width="44" height="211" rx="3" fill="#18181b" stroke="#18181b" stroke-width="1.5"/><rect x="1057" y="280" width="44" height="211" rx="3" fill="#fef2f2" stroke="#18181b" stroke-width="1.5"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 价格与计费避坑</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">警惕违背成本常识的「超低价不限</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">设备无限流量」宣传套路</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">教你识别严重超售、晚高峰限速到 1Mbps 的常见营销话术。</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRC-CHEAP-UNLIMITED-TRAPS</text>
+</svg>

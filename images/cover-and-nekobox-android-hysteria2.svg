@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Android 使用 NekoBox 开启 Hysteria2 弱网加速配置步骤">
+  <rect width="1200" height="630" fill="#f7f5fb"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#6d28d9"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#4c1d95" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#4c1d95" stroke-width="2"/>
+      <polyline points="792,329 844,389 896,375 948,371 1000,355 1052,379 1104,334" stroke="#6d28d9" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,270 844,243 896,257 948,231 1000,228 1052,297 1104,298" stroke="#db2777" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · Android 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4c1d95" stroke-width="2"/>
+  <text x="64" y="252" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Android 使用 Neko</text>
+  <text x="64" y="310" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Box 开启 Hysteri…</text>
+  <text x="64" y="378" fill="#5b5573" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">特别适合地铁、高铁 5G 弱网环境，发挥 Hysteria…</text>
+  <text x="64" y="534" fill="#5b5573" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AND-NEKOBOX-ANDROID-HYSTERIA2</text>
+</svg>

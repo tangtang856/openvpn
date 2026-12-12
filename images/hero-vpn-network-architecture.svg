@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="跨境代理节点传输路径">
+  <rect width="800" height="440" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="764" height="404" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="764" height="8" fill="#b91c1c"/>
+  <g>
+    <circle cx="559.2" cy="220" r="18" fill="#ffffff" stroke="#18181b" stroke-width="2.5"/>
+    <circle cx="636.16" cy="151.12" r="16" fill="#fef2f2" stroke="#b91c1c" stroke-width="2.5"/>
+    <circle cx="636.16" cy="288.88" r="16" fill="#f2efe8" stroke="#18181b" stroke-width="2.5"/>
+    <circle cx="711.04" cy="220" r="20" fill="#18181b"/>
+    <line x1="573.76" y1="205.24" x2="621.6" y2="163.42000000000002" stroke="#b91c1c" stroke-width="2.5"/>
+    <line x1="573.76" y1="234.76000000000002" x2="621.6" y2="276.58" stroke="#18181b" stroke-width="2"/>
+    <line x1="650.72" y1="163.42000000000002" x2="694.4" y2="205.24" stroke="#b91c1c" stroke-width="2.5"/>
+    <line x1="650.72" y1="276.58" x2="694.4" y2="234.76000000000002" stroke="#18181b" stroke-width="2"/>
+  </g>
+  <text x="42" y="119" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">COVER STORY · 架构图解</text>
+  <line x1="42" y1="136" x2="222" y2="136" stroke="#18181b" stroke-width="2"/>
+  <text x="42" y="211" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="31" font-weight="800">跨境代理节点传输路径</text>
+  <text x="42" y="264" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16">本地设备 → 多线 BGP 入口 → IEPL/IPLC 专线 → 落地节点</text>
+  <text x="42" y="370" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

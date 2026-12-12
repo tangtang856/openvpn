@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Google Gemini 不同地区节点可用性与响应速度观察">
+  <rect width="1200" height="630" fill="#f4f7f5"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#14532d" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#15803d"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#14532d" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#14532d" stroke-width="2"/>
+      <polyline points="792,383 844,344 896,337 948,345 1000,345 1052,357 1104,394" stroke="#15803d" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,207 844,181 896,279 948,224 1000,171 1052,296 1104,260" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · AI 时代网络专题</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#14532d" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Google Gemini 不</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">同地区节点可用性与响应速度观察</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">对比美区、日区与新加坡节点在使用 Gemini 时的实际差…</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AIS-GEMINI-REGION-AVAILABILITY</text>
+</svg>

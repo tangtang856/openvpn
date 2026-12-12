@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场 VPN 综合排行五大评估权重">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="1164" height="8" fill="#b91c1c"/>
+  <g>
+      <rect x="792" y="315.5" width="59.28" height="176.5" fill="#d6d3cb" stroke="#18181b" stroke-width="1.5"/>
+      <rect x="873.12" y="237.84" width="59.28" height="254.16" fill="#a1a1aa" stroke="#18181b" stroke-width="1.5"/>
+      <rect x="954.24" y="167.24" width="59.28" height="324.76" fill="#b91c1c" stroke="#18181b" stroke-width="1.5"/>
+      <rect x="1035.3600000000001" y="266.08" width="59.28" height="225.92000000000002" fill="#18181b"/>
+    </g>
+  <text x="64" y="170" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">METHODOLOGY · 排行标准</text>
+  <line x1="64" y1="195" x2="244" y2="195" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="302" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">机场 VPN 综合排行五大评估权重</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="20">稳定性 35% · 线路延迟 25% · 协议 15% · 透明度 15% · 运维 10%</text>
+  <text x="64" y="529" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

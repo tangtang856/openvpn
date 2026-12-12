@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="为什么访问 Google 或 Cloudflare 老是弹人机验证？成因与解法">
+  <rect width="1200" height="630" fill="#f4f7f5"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#14532d" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#15803d"/>
+  <g><line x1="792" y1="491" x2="1104" y2="491" stroke="#14532d" stroke-width="2"/><rect x="792" y="237" width="44" height="254" rx="3" fill="#0f172a" stroke="#14532d" stroke-width="1.5"/><rect x="845" y="347" width="44" height="144" rx="3" fill="#dcfce7" stroke="#14532d" stroke-width="1.5"/><rect x="898" y="354" width="44" height="137" rx="3" fill="#0f172a" stroke="#14532d" stroke-width="1.5"/><rect x="951" y="195" width="44" height="296" rx="3" fill="#15803d" stroke="#14532d" stroke-width="1.5"/><rect x="1004" y="260" width="44" height="231" rx="3" fill="#0f172a" stroke="#14532d" stroke-width="1.5"/><rect x="1057" y="285" width="44" height="206" rx="3" fill="#dcfce7" stroke="#14532d" stroke-width="1.5"/></g>
+  <text x="64" y="148" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 线路与节点原理</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#14532d" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">为什么访问 Google 或 </text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Cloudflare 老是弹…</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">从共享出口 IP 并发度解析验证码增多原因及换节点思路。</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // ARC-LANDING-IP-CAPTCHA-CAUSES</text>
+</svg>

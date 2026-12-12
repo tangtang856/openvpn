@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="macOS（M1/M2/M3/M4）安装配置 Clash Verge Rev 教程">
+  <rect width="1200" height="630" fill="#1e1b4b"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4338ca" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#38bdf8"/>
+  <g>
+      <rect x="792" y="126" width="162" height="218" fill="#38bdf8" stroke="#4338ca" stroke-width="2"/>
+      <rect x="960" y="126" width="144" height="218" fill="#312e81" stroke="#4338ca" stroke-width="2"/>
+      <rect x="792" y="350" width="162" height="141" fill="#312e81" stroke="#4338ca" stroke-width="2"/>
+      <circle cx="1032" cy="421" r="45" fill="#f472b6" stroke="#4338ca" stroke-width="2"/>
+    </g>
+  <text x="64" y="148" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · macOS 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4338ca" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">macOS安装配置 Clash</text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800"> Verge Rev 教程</text>
+  <text x="64" y="378" fill="#c7d2fe" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">针对 Apple Silicon 与 Intel Mac …</text>
+  <text x="64" y="534" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // MAC-CLASH-VERGE-MACOS-APPLE-SILI</text>
+</svg>

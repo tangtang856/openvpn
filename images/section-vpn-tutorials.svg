@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="全平台配置与分流手册">
+  <rect width="800" height="450" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="764" height="414" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="764" height="8" fill="#b91c1c"/>
+  <g>
+      <rect x="528" y="99" width="208" height="252" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+      <rect x="546" y="154.44" width="14" height="14" fill="#b91c1c"/>
+      <rect x="570" y="159.48" width="144" height="8" fill="#18181b"/>
+      <rect x="546" y="222.48000000000002" width="14" height="14" fill="#18181b"/>
+      <rect x="570" y="227.52" width="126" height="8" fill="#71717a"/>
+      <rect x="546" y="290.52" width="14" height="14" fill="#b91c1c"/>
+      <rect x="570" y="295.56" width="138" height="8" fill="#71717a"/>
+    </g>
+  <text x="42" y="122" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">NO.05 · 使用教程</text>
+  <line x1="42" y1="140" x2="222" y2="140" stroke="#18181b" stroke-width="2"/>
+  <text x="42" y="216" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="31" font-weight="800">全平台配置与分流手册</text>
+  <text x="42" y="270" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="16">订阅导入 · 规则模式 · 五步故障排查</text>
+  <text x="42" y="378" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OPENVPN.WIKI · INDEPENDENT REVIEW GUIDE</text>
+</svg>

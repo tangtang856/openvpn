@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="2027 首选机场VPN推荐指南：16家核验品牌按办公、流媒体与性价比选型">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#b91c1c"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#18181b" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#18181b" stroke-width="2"/>
+      <polyline points="792,347 844,353 896,429 948,391 1000,372 1052,364 1104,386" stroke="#b91c1c" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,173 844,234 896,176 948,228 1000,279 1052,207 1104,186" stroke="#18181b" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">机场推荐 · 场景推荐</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">2027 首选机场VPN推荐指</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">南：16家核验品牌按办公、流…</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">结合 16 家核验机场的月付价格、流量配额与专属福利，梳理…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // BEST-STABLE-VPN-AIRPORTS-GUIDE</text>
+</svg>

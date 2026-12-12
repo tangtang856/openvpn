@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="宽带 PPPoE 环境下调整 TUN MTU 减少分片丢包技巧">
+  <rect width="1200" height="630" fill="#f9f9f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#365314" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#4d7c0f"/>
+  <g><rect x="821" y="126" width="255" height="77" rx="6" fill="#ecfccb" stroke="#365314" stroke-width="2"/><rect x="812" y="217" width="273" height="77" rx="6" fill="#ecfccb" stroke="#365314" stroke-width="2"/><rect x="803" y="308" width="291" height="77" rx="6" fill="#ecfccb" stroke="#365314" stroke-width="2"/><rect x="831" y="399" width="234" height="77" rx="6" fill="#4d7c0f" stroke="#365314" stroke-width="2"/></g>
+  <text x="64" y="148" fill="#4d7c0f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 协议调优与提速</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#365314" stroke-width="2"/>
+  <text x="64" y="252" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">宽带 PPPoE 环境下调整 </text>
+  <text x="64" y="310" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">TUN MTU 减少分片丢包…</text>
+  <text x="64" y="378" fill="#4d5c3b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">将 TUN MTU 设为 1400–1492 排查部分网页…</text>
+  <text x="64" y="534" fill="#4d5c3b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRO-MTU-TUNING-REDUCE-FRAGMENT</text>
+</svg>

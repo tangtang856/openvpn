@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="梯子云、全球云与灵动云三强中转方案横向对比">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#b91c1c"/>
+  <g><rect x="809" y="126" width="279" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="838" y="217" width="221" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="836" y="308" width="224" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><rect x="799" y="399" width="298" height="77" rx="6" fill="#fef2f2" stroke="#18181b" stroke-width="2"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 16大品牌横向点评</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">梯子云、全球云与灵动云三强中转</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">方案横向对比</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">梳理 ¥20–¥25 中转梯队在最大流量上限（500GB）…</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CMP-LADDER-GLOBAL-LINGDONG-COMPA</text>
+</svg>

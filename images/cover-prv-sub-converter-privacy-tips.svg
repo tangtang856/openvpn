@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="使用在线订阅转换工具时的隐私边界与本地替代方案">
+  <rect width="1200" height="630" fill="#f5f6fa"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#1d4ed8"/>
+  <g><path d="M 948 174 L 1029 241.5 L 1029 341.4 Q 948 457.5 948 444 Q 867 403.5 867 341.4 L 867 241.5 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3.5"/><circle cx="948" cy="319" r="22" fill="#1d4ed8"/><line x1="918" y1="342.5" x2="978" y2="342.5" stroke="#1e3a8a" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#1d4ed8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 隐私与安全实践</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">使用在线订阅转换工具时的隐私边</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">界与本地替代方案</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">提醒避免将个人订阅链接随意粘贴至不可信的第三方转换站。</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRV-SUB-CONVERTER-PRIVACY-TIPS</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Shadowsocks AEAD 与 2022 加密方式性能与客户端兼容指南">
+  <rect width="1200" height="630" fill="#fdf8f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#7c2d12" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#c2410c"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#7c2d12" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#7c2d12" stroke-width="2"/>
+      <polyline points="792,430 844,414 896,351 948,398 1000,407 1052,377 1104,367" stroke="#c2410c" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,228 844,177 896,295 948,179 1000,261 1052,285 1104,175" stroke="#18181b" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#c2410c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 协议调优与提速</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#7c2d12" stroke-width="2"/>
+  <text x="64" y="252" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Shadowsocks AEA</text>
+  <text x="64" y="310" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">D 与 2022 加密方式性…</text>
+  <text x="64" y="378" fill="#57534e" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">解释新老加密算法在低功耗路由器与手机上的吞吐差异。</text>
+  <text x="64" y="534" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRO-SHADOWSOCKS-2022-PERFORMANCE</text>
+</svg>

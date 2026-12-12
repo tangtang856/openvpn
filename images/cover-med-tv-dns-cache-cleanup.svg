@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="智能电视与盒子切换解锁节点后不生效的缓存清理步骤">
+  <rect width="1200" height="630" fill="#f7f5fb"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#6d28d9"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#4c1d95" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#4c1d95" stroke-width="2"/>
+      <polyline points="792,347 844,433 896,400 948,432 1000,436 1052,399 1104,332" stroke="#6d28d9" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,218 844,268 896,282 948,203 1000,254 1052,209 1104,194" stroke="#db2777" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · 流媒体与游戏影音</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4c1d95" stroke-width="2"/>
+  <text x="64" y="252" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">智能电视与盒子切换解锁节点后不</text>
+  <text x="64" y="310" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">生效的缓存清理步骤</text>
+  <text x="64" y="378" fill="#5b5573" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">重启 App、刷新电视 DNS 缓存与检查 IPv6 关闭…</text>
+  <text x="64" y="534" fill="#5b5573" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // MED-TV-DNS-CACHE-CLEANUP</text>
+</svg>

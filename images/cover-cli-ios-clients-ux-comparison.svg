@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="iOS 三大主流工具（小火箭 / Stash / QX）日常体验差异">
+  <rect width="1200" height="630" fill="#f3f8fa"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#155e75" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#0e7490"/>
+  <g><line x1="792" y1="491" x2="1104" y2="491" stroke="#155e75" stroke-width="2"/><rect x="792" y="212" width="44" height="279" rx="3" fill="#d97706" stroke="#155e75" stroke-width="1.5"/><rect x="845" y="251" width="44" height="240" rx="3" fill="#cffafe" stroke="#155e75" stroke-width="1.5"/><rect x="898" y="330" width="44" height="161" rx="3" fill="#d97706" stroke="#155e75" stroke-width="1.5"/><rect x="951" y="259" width="44" height="232" rx="3" fill="#0e7490" stroke="#155e75" stroke-width="1.5"/><rect x="1004" y="394" width="44" height="97" rx="3" fill="#d97706" stroke="#155e75" stroke-width="1.5"/><rect x="1057" y="153" width="44" height="338" rx="3" fill="#cffafe" stroke="#155e75" stroke-width="1.5"/></g>
+  <text x="64" y="148" fill="#0e7490" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 客户端生态观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#155e75" stroke-width="2"/>
+  <text x="64" y="252" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">iOS 三大主流工具日常体验差</text>
+  <text x="64" y="310" fill="#0f172a" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">异</text>
+  <text x="64" y="378" fill="#475569" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">从新手上手难度、价格与规则兼容性三个角度帮你选对工具。</text>
+  <text x="64" y="534" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CLI-IOS-CLIENTS-UX-COMPARISON</text>
+</svg>

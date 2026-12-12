@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="VLESS 与 XTLS-Vision 为什么成为新一代主流协议">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#b91c1c"/>
+  <g><rect x="792" y="126" width="312" height="365" rx="10" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><circle cx="820" cy="158" r="7" fill="#b91c1c"/><rect x="840" y="152" width="146" height="12" rx="4" fill="#18181b" opacity="0.35"/><circle cx="820" cy="238" r="7" fill="#18181b"/><rect x="840" y="232" width="148" height="12" rx="4" fill="#18181b" opacity="0.49"/><circle cx="820" cy="318" r="7" fill="#b91c1c"/><rect x="840" y="312" width="215" height="12" rx="4" fill="#18181b" opacity="0.63"/><circle cx="820" cy="398" r="7" fill="#18181b"/><rect x="840" y="392" width="156" height="12" rx="4" fill="#18181b" opacity="0.77"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 协议演进与安全</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">VLESS 与 XTLS-Vi</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">sion 为什么成为新一代主…</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">解读减少二次加密开销与提升抗特征识别能力的架构优势。</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRT-VLESS-XTLS-VISION-EXPLAINED</text>
+</svg>

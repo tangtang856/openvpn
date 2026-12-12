@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="2027 机场 VPN 综合排行评估体系：16家品牌评分权重与核验规范">
+  <rect width="1200" height="630" fill="#1e1b4b"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4338ca" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#38bdf8"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#4338ca" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#4338ca" stroke-width="2"/>
+      <polyline points="792,435 844,377 896,343 948,366 1000,331 1052,418 1104,381" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,238 844,193 896,271 948,291 1000,251 1052,261 1104,274" stroke="#f472b6" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">机场排行 · 排行方法论</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4338ca" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">2027 机场 VPN 综合排</text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">行评估体系：16家品牌评分权…</text>
+  <text x="64" y="378" fill="#c7d2fe" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">公开 openvpn.wiki 机场排行栏目的五大评分维度…</text>
+  <text x="64" y="534" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AIRPORT-VPN-RANKING-METHODOLOGY-</text>
+</svg>

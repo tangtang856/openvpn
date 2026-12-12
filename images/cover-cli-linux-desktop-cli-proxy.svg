@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Linux 桌面（Ubuntu/Arch）与无头服务器配置代理体验分享">
+  <rect width="1200" height="630" fill="#f9f9f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#365314" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#4d7c0f"/>
+  <g><path d="M 812 217 L 903 169 L 993 334 L 1084 416" fill="none" stroke="#4d7c0f" stroke-width="4"/><g><rect x="800" y="205" width="24" height="24" rx="4" fill="#ecfccb" stroke="#365314" stroke-width="2"/><rect x="891" y="157" width="24" height="24" rx="4" fill="#ecfccb" stroke="#365314" stroke-width="2"/><rect x="981" y="322" width="24" height="24" rx="4" fill="#ecfccb" stroke="#365314" stroke-width="2"/><rect x="1072" y="404" width="24" height="24" rx="4" fill="#4d7c0f" stroke="#365314" stroke-width="2"/></g></g>
+  <text x="64" y="148" fill="#4d7c0f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 客户端生态观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#365314" stroke-width="2"/>
+  <text x="64" y="252" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Linux 桌面与无头服务器配</text>
+  <text x="64" y="310" fill="#1a2e05" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">置代理体验分享</text>
+  <text x="64" y="378" fill="#4d5c3b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">覆盖 GNOME 系统代理、环境变量与 systemd 守…</text>
+  <text x="64" y="534" fill="#4d5c3b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CLI-LINUX-DESKTOP-CLI-PROXY</text>
+</svg>

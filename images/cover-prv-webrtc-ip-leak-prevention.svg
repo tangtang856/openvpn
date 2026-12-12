@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="浏览器 WebRTC 暴露真实 IP 原理与主流浏览器关闭方法">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#374151" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#10b981"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#374151" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#374151" stroke-width="2"/>
+      <polyline points="792,389 844,381 896,378 948,436 1000,412 1052,349 1104,416" stroke="#10b981" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,237 844,184 896,195 948,182 1000,265 1052,258 1104,179" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 隐私与安全实践</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#374151" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">浏览器 WebRTC 暴露真实</text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800"> IP 原理与主流浏览器关闭…</text>
+  <text x="64" y="378" fill="#9ca3af" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">覆盖 Chrome、Edge 与 Firefox 的 We…</text>
+  <text x="64" y="534" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // PRV-WEBRTC-IP-LEAK-PREVENTION</text>
+</svg>

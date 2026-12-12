@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Android 系统「私人 DNS」与代理客户端冲突解决方案">
+  <rect width="1200" height="630" fill="#f9f7f2"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#18181b" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#b91c1c"/>
+  <g><rect x="792" y="126" width="312" height="365" rx="10" fill="#fef2f2" stroke="#18181b" stroke-width="2"/><circle cx="820" cy="158" r="7" fill="#b91c1c"/><rect x="840" y="152" width="175" height="12" rx="4" fill="#18181b" opacity="0.35"/><circle cx="820" cy="238" r="7" fill="#18181b"/><rect x="840" y="232" width="176" height="12" rx="4" fill="#18181b" opacity="0.49"/><circle cx="820" cy="318" r="7" fill="#b91c1c"/><rect x="840" y="312" width="204" height="12" rx="4" fill="#18181b" opacity="0.63"/><circle cx="820" cy="398" r="7" fill="#18181b"/><rect x="840" y="392" width="184" height="12" rx="4" fill="#18181b" opacity="0.77"/></g>
+  <text x="64" y="148" fill="#b91c1c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · Android 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#18181b" stroke-width="2"/>
+  <text x="64" y="252" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">Android 系统「私人 D</text>
+  <text x="64" y="310" fill="#18181b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">NS」与代理客户端冲突解决方案</text>
+  <text x="64" y="378" fill="#52525b" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">说明私人 DNS 设置为自动或关闭如何避免规则分流失效。</text>
+  <text x="64" y="534" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AND-ANDROID-PRIVATE-DNS-CONFLICT</text>
+</svg>

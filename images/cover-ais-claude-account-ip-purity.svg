@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="使用 Claude 时为什么特别强调固定国家与纯净落地 IP">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#374151" stroke-width="2"/>
+  <rect x="18" y="18" width="10" height="594" fill="#10b981"/>
+  <g><circle cx="948" cy="308.5" r="28" fill="none" stroke="#10b981" stroke-width="2.2" stroke-dasharray="92 18" opacity="0.85"/><circle cx="948" cy="308.5" r="52" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="110 18" opacity="0.85"/><circle cx="948" cy="308.5" r="76" fill="none" stroke="#10b981" stroke-width="4" stroke-dasharray="100 18" opacity="0.85"/><circle cx="948" cy="308.5" r="100" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="98 18" opacity="0.85"/><circle cx="948" cy="308.5" r="124" fill="none" stroke="#10b981" stroke-width="2.2" stroke-dasharray="66 18" opacity="0.85"/><circle cx="948" cy="308.5" r="14" fill="#10b981"/></g>
+  <text x="64" y="148" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · AI 时代网络专题</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#374151" stroke-width="2"/>
+  <text x="64" y="252" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">使用 Claude 时为什么特</text>
+  <text x="64" y="310" fill="#ffffff" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">别强调固定国家与纯净落地 IP</text>
+  <text x="64" y="378" fill="#9ca3af" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">总结降低账号异常风控的 4 条实用网络习惯。</text>
+  <text x="64" y="534" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // AIS-CLAUDE-ACCOUNT-IP-PURITY</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="为什么 95% 的日常场景都应该坚持规则模式而非全局模式">
+  <rect width="1200" height="630" fill="#f7f5fb"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#6d28d9"/>
+  <g><circle cx="948" cy="308.5" r="48" fill="none" stroke="#4c1d95" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="93" fill="none" stroke="#4c1d95" stroke-width="1.2" opacity="0.35"/><circle cx="948" cy="308.5" r="137" fill="none" stroke="#4c1d95" stroke-width="1.2" opacity="0.35"/><polygon points="948,202 1039,256 1013,346 948,438 845,368 892,276" fill="#6d28d9" fill-opacity="0.28" stroke="#6d28d9" stroke-width="3"/></g>
+  <text x="64" y="148" fill="#6d28d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">博客文章 · 客户端生态观察</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#4c1d95" stroke-width="2"/>
+  <text x="64" y="252" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">为什么 95% 的日常场景都应</text>
+  <text x="64" y="310" fill="#1e1b4b" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">该坚持规则模式而非全局模式</text>
+  <text x="64" y="378" fill="#5b5573" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">量化对比国内网站延迟、银行 App 兼容性与月流量节省幅度。</text>
+  <text x="64" y="534" fill="#5b5573" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // CLI-WHY-RULE-MODE-BEATS-GLOBAL</text>
+</svg>

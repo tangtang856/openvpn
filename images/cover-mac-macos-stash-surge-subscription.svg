@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="macOS 使用 Stash 或 Surge 导入通用机场订阅要点">
+  <rect width="1200" height="630" fill="#fdf8f6"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#7c2d12" stroke-width="2"/>
+  <rect x="18" y="604" width="1164" height="8" fill="#c2410c"/>
+  <g fill="none">
+      <line x1="792" y1="491" x2="1104" y2="491" stroke="#7c2d12" stroke-width="2"/>
+      <line x1="792" y1="126" x2="792" y2="491" stroke="#7c2d12" stroke-width="2"/>
+      <polyline points="792,342 844,348 896,346 948,379 1000,358 1052,336 1104,334" stroke="#c2410c" stroke-width="4" stroke-linejoin="round"/>
+      <polyline points="792,196 844,238 896,204 948,280 1000,263 1052,259 1104,212" stroke="#18181b" stroke-width="2.5" stroke-dasharray="7 5"/>
+    </g>
+  <text x="64" y="148" fill="#c2410c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">使用教程 · macOS 教程</text>
+  <line x1="64" y1="166" x2="224" y2="166" stroke="#7c2d12" stroke-width="2"/>
+  <text x="64" y="252" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">macOS 使用 Stash </text>
+  <text x="64" y="310" fill="#1c1917" font-family="Georgia, 'Songti SC', 'Noto Serif SC', serif" font-size="40" font-weight="800">或 Surge 导入通用机场…</text>
+  <text x="64" y="378" fill="#57534e" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, sans-serif" font-size="21">说明标准订阅与专用订阅格式区别，以及规则集更新注意事项。</text>
+  <text x="64" y="534" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">OPENVPN.WIKI // MAC-MACOS-STASH-SURGE-SUBSCRIPTI</text>
+</svg>
